@@ -22,6 +22,7 @@
     "light": "One Light",
     "dark": "One Dark"
   },
+  "autosave": "on_window_change",
   "outline_panel": {
     "button": true,
     "default_width": 300,
